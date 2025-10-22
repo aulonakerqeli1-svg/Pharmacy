@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medicine Page</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Andika&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="../css/medicine.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" type="text/css"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+     <a href="#" class="logo">
+       <img src="../img/logo.png" alt="Logo"> 
+      </a> 
+      
+      <!-- Navbar -->
+      <nav class="headbar"> 
+        <a href="index.html">Home</a> 
+        <a href="login.html">Login</a> 
+        <a href="doc.html">Doctor</a> 
+        <a href="medicine.html" class="active">Medicine</a> 
+        <a href="service.html">Service</a> 
+        <a href="contact.html">Contact</a> 
+      </nav> 
+      
+      <!-- Button -->
+      <div class="menubtn"> 
+        <button>Helpline</button> 
+      </div> 
+      
+      <!-- Icons -->
+      <div class="icon"> 
+        <div class="fa fa-search" id="search-btn" title="Search"></div> 
+        <div class="fa fa-shopping-cart" id="cart-btn" title="Cart"></div> 
+        <div class="fa fa-upload" id="fa-up-btn" title="Upload"></div> 
+      </div> 
+      
+      <!-- Search Form -->
+      <form class="search-form" onsubmit="return false;"> 
+        <input type="search" id="search-box" placeholder="Type Something...."> 
+        <label for="search-box" class="fa fa-search"></label> 
+      </form> 
+      
+      <!-- Shopping Cart -->
+      <div class="shopping-cart"> 
+        <div class="box"> 
+          <img src="../img/1.png" alt="Immunity Tablet 60's"> 
+          <i class="fa fa-trash" title="Remove"></i> 
+          <div class="content"> 
+            <h3>Immunity Tablet 60's</h3> 
+            <span class="price">$5.99</span> 
+          </div> 
+        </div> 
+        <div class="box"> 
+          <img src="sunscrem.jpeg" alt="Sunscream"> 
+          <i class="fa fa-trash" title="Remove"></i> 
+          <div class="content"> 
+            <h3>Sunscream</h3> 
+            <span class="price">$6.79</span> 
+          </div> 
+        </div> 
+        <div class="box"> 
+          <img src=".Moistruzer.png" alt="Moisturizer"> 
+          <i class="fa fa-trash" title="Remove"></i> 
+          <div class="content"> 
+            <h3>Moistruzer Cream</h3> 
+            <span class="price">$10.44</span> 
+          </div> 
+        </div> 
+      </div> 
+      
+      <!-- Upload Form -->
+      <div class="upload-form"> 
+        <input class="default-btn" type="file" hidden> 
+        <div class="btn"> 
+          <button onclick="active()" type="button" class="custom-btn">Upload Presecition</button> 
+        </div> 
+        <div class="file-name">No File Chosen</div> 
+      </div> 
+  </header> 
+  
+  <!-- ======= Medicine SECTION - TOP (first group) ======= -->
+  <section class="top" id="top"> 
+    <div class="container"> 
+      <h1 class="heading">WELLNESS</h1> 
+      <hr> 
+    </div> 
+    
+    <!-- box-container (TOP) -->
+    <div class="box-container"> 
+      <!-- 1 -->
+      <div class="box"> 
+        <div class="slide-img"> 
+          <img src="../img/Hand-Sanitizer.png" alt="Hand Sanitizer"> 
+          <div class="overlay"> 
+            <p>It's one of its kinde hygiene product that kills 99.99% germs. It also keeps your hands soft and moisturized.</p> 
+            <a href="#" class="learn-btn">Learn More</a> 
+          </div> 
+        </div> 
+        <div class="stars"> 
+          <i class="fa fa-star"></i> 
+          <i class="fa fa-star"></i> 
+          <i class="fa fa-star"></i> 
+          <i class="fa fa-star"></i> 
+          <i class="fa fa-star-half"></i> 
+        </div> 
+        <div class="detail-box"> 
+          <div class="type"> 
+            <a href="#">Hand Sanitizer 500ml</a> 
+            <span>New arrival</span> 
+          </div> 
+          <a href="#" class="price">$25</a> 
+        </div> 
+        <a href="#" class="my-button" title="b-title">Order Now</a> 
+        <a href="#" class="my-button" title="b-title">Add to cart</a> 
+      </div>
+      <!-- 2 --> 
+      <div class="box"> 
+        <div class="slide-img"> 
+          <img src="../img/shampo.png" alt="Shampoo"> 
+          <div class="overlay"> 
+            <p>Advanced formula facilitates deep cleansing to help make your scalp fight dandruff and itchiness</p> 
+            <a href="#" class="learn-btn">Learn More</a> 
+          </div> 
+        </div> 
+        <div class="stars"> 
+          <i class="fa fa-star"></i> 
+          <i class="fa fa-star"></i> 
+          <i class="fa fa-star"></i> 
+          <i class="fa fa-star"></i> 
+          <i class="fa fa-star-half"></i> 
+        </div> 
+        <div class="detail-box"> 
+          <div class="type"> 
+            <a href="#">Shampoo & Conditioner 180ml</a> 
+            <span>New arrival</span> 
+          </div> 
+          <a href="#" class="price">$30</a> 
+        </div> 
+        <a href="#" class="my-button">Order Now</a> 
+        <a href="#" class="my-button">Add to cart</a> 
+      </div> 
+      <!-- 4 --> 
+      <div class="box"> 
+        <div class="slide-img"> 
+          <img src="../img/Moisturizer.jpeg" alt="Moisturizer"> 
+          <div class="overlay"> 
+            <p>Keratolytic qualities of moisturex crem can smooth rough, scaly skin. It makes the skin healthy, fully protected and shiny.</p> 
+            <a href="#" class="learn-btn">Learn More</a> 
+          </div> 
+        </div> 
+        <div class="stars"> 
+          <i class="fa fa-star"></i> 
+          <i class="fa fa-star"></i> 
+          <i class="fa fa-star"></i> 
+          <i class="fa fa-star"></i> 
+          <i class="fa fa-star-half"></i> 
+        </div> 
+        <div class="detail-box"> 
+          <div class="type"> 
+            <a href="#">Moisturizer Crem 100gm</a> 
+            <span>New arrival</span> 
+          </div> 
+          <a href="#" class="price">$25</a> 
+        </div> 
+        <a href="#" class="my-button">Order Now</a> 
+        <a href="#" class="my-button">Add to cart</a> 
+      </div> 
+      <!-- 5 --> 
+      <div class="box"> 
+        <div class="slide-img"> 
+          <img src="../img/Soap.png" alt="Anti Bacterial Soap"> 
+          <div class="overlay"> 
+            <p>Provide protection against germs, has triclosan that helps to keep your body clean and protected.</p> 
+            <a href="#" class="learn-btn">Learn More</a> 
+          </div> 
+        </div> 
+        <div class="stars"> 
+          <i class="fa fa-star"></i> 
+          <i class="fa fa-star"></i> 
+          <i class="fa fa-star"></i> 
+          <i class="fa fa-star"></i> 
+          <i class="fa fa-star-half"></i> 
+        </div> 
+        <div class="detail-box"> 
+          <div class="type"> 
+            <a href="#">Anti Bacterial Soap 75gm</a> 
+            <span>New arrival</span> 
+          </div> 
+          <a href="#" class="price">$9</a> 
+        </div> 
+        <a href="#" class="my-button">Order Now</a> 
+        <a href="#" class="my-button">Add to cart</a> 
+      </div> 
+    </div> 
+    <!-- end box-container (TOP) -->
+  </section>
+  
+  <!-- ======= Medicine SECTION - BOTTOM (second group) ======= -->
+  <section class="bottom" id="bottom"> 
+    <div class="container"> 
+      <h1 class="heading">Medicine</h1> 
+      <hr> 
+    </div> 
+    
+    <!-- box-container (BOTTOM) -->
+    <div class="box-container"> 
+      <!-- 6 --> 
+      <div class="box"> 
+        <div class="slide-img"> 
+          <img src="../img/pactamol.png" alt="Paractamol" style="width:90%;padding-left:15%;"> 
+          <div class="overlay"> 
+            <p>Fever and pain, tonsilitis, upper respiratory tract infection, Post-Immunization reactions.</p> 
+            <a href="#" class="learn-btn">Learn More</a> 
+          </div> 
+        </div> 
+        <div class="stars"> 
+          <i class="fa fa-star"></i> 
+          <i class="fa fa-star"></i> 
+          <i class="fa fa-star"></i> 
+          <i class="fa fa-star"></i> 
+          <i class="fa fa-star-half"></i> 
+        </div> 
+        <div class="detail-box"> 
+          <div class="type"> 
+            <a href="#">Paractamol 15gm</a> 
+            <span>New arrival</span> 
+          </div> 
+          <a href="#" class="price">$6</a> 
+        </div> 
+        <a href="#" class="my-button">Order Now</a> 
+        <a href="#" class="my-button">Add to cart</a> 
+      </div> 
+      <!-- 7 --> 
+      <div class="box"> 
+        <div class="slide-img"> 
+          <img src="../img/vitaminD3.png" alt="Vitamin D3"> 
+          <div class="overlay"> 
+            <p>Maintain levels of the vitamin D3 in your body, Maintain healthy bones and teeth.</p> 
+            <a href="#" class="learn-btn">Learn More</a> 
+          </div> 
+        </div> 
+        <div class="stars"> 
+          <i class="fa fa-star"></i> 
+          <i class="fa fa-star"></i> 
+          <i class="fa fa-star"></i> 
+          <i class="fa fa-star"></i> 
+          <i class="fa fa-star-half"></i> 
+        </div> 
+        <div class="detail-box"> 
+          <div class="type"> 
+            <a href="#">Vitamin D3 Tablet 10's</a> 
+            <span>New arrival</span> 
+          </div> 
+          <a href="#" class="price">$10</a> 
+        </div> 
+        <a href="#" class="my-button">Order Now</a> 
+        <a href="#" class="my-button">Add to cart</a> 
+      </div> 
+      <!-- 8 --> 
+      <div class="box"> 
+        <div class="slide-img"> 
+          <img src="../img/ImmunityTab.png" alt="Immunity Tablet"> 
+          <div class="overlay"> 
+            <p>Strengthens body's defense system against cold cough; helps the body to fight against seasonal viral infections.</p> 
+            <a href="#" class="learn-btn">Learn More</a> 
+          </div> 
+        </div> 
+        <div class="stars"> 
+          <i class="fa fa-star"></i> 
+          <i class="fa fa-star"></i> 
+          <i class="fa fa-star"></i> 
+          <i class="fa fa-star"></i> 
+          <i class="fa fa-star-half"></i> 
+        </div> 
+        <div class="detail-box"> 
+          <div class="type"> 
+            <a href="#">Immunity Tablet 60's</a> 
+            <span>New arrival</span> 
+          </div> 
+          <a href="#" class="price">$25</a> 
+        </div> 
+        <a href="#" class="my-button">Order Now</a> 
+        <a href="#" class="my-button">Add to cart</a> 
+      </div> 
+      <!-- 9 --> 
+      <div class="box"> 
+        <div class="slide-img"> 
+          <img src="../img/Diabetis.png" alt="Diabetis"> 
+          <div class="overlay"> 
+            <p>Helps in the management of normalizing insulin function, Boost immune system, Maintains blood sugar level.</p> 
+            <a href="#" class="learn-btn">Learn More</a> 
+          </div> 
+        </div> 
+        <div class="stars"> 
+          <i class="fa fa-star"></i> 
+          <i class="fa fa-star"></i> 
+          <i class="fa fa-star"></i> 
+          <i class="fa fa-star"></i> 
+          <i class="fa fa-star-half"></i> 
+        </div> 
+        <div class="detail-box"> 
+          <div class="type"> 
+            <a href="#">Diabetis Tablet 10's</a> 
+            <span>New arrival</span> 
+          </div> 
+          <a href="#" class="price">$8</a> 
+        </div> 
+        <a href="#" class="my-button">Order Now</a> 
+        <a href="#" class="my-button">Add to cart</a> 
+      </div> 
+    </div> 
+    <!-- end box-container (BOTTOM) -->
+  </section>
+  
+  <!-- link for js -->
+  <script type="text/javascript" src="med.js"></script>
+</body>
+</html>

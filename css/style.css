@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=Andika&display=swap');
+
+/* Root variables */
+:root {
+    --black: black;
+    --purple: purple;
+    --light-color: #666;
+    --box-shadow: 0 .5rem 1.5rem rgba(0, 0, 0, .1);
+}
+
+/* Reset & Global Styles */
+* {
+    font-family: 'Andika', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border: none;
+    outline: none;
+    text-decoration: none;
+    text-transform: none;
+    transition: all 0.2s linear;
+}
+
+html {
+    font-size: 62.5%;
+    overflow-x: hidden;
+    scroll-padding-top: 7rem;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #fff;
+    padding-top: 100px;
+}
+
+/* Header */
+.header {
+    height: 100px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem 9%;
+    background-color: #fff;
+    z-index: 1000;
+    box-shadow: var(--box-shadow);
+    border-bottom: 1px solid #ccc;
+}
+
+/* Logo */
+.header .logo img {
+    height: 80px;
+    width: auto;
+}
+
+/* Navbar (headbar) */
+.headbar {
+    display: flex;
+    gap: 2rem;
+}
+
+.headbar a {
+    font-size: 1.7rem;
+    border-radius: .5rem;
+    padding: .5rem 1.5rem;
+    color: var(--light-color);
+    position: relative;
+}
+
+.headbar a:hover {
+    color: #fff;
+    background: linear-gradient(120deg, #FAB2FF 40%, #663399);
+}
+
+/* Helpline Button */
+.menubtn {
+    margin-left: 2rem;
+}
+
+.menubtn button {
+    padding: 10px 45px;
+    text-align: center;
+    font-size: 1.4rem;
+    color: #fff;
+    border: none;
+    background-image: linear-gradient(to right, #649bff, #0070fa, #649bff);
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.menubtn button:hover {
+    opacity: 0.9;
+}
+
+/* Main Section */
+.main {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5rem 10%;
+    gap: 2rem;
+}
+
+.main .left {
+    flex: 1;
+    text-align: left;
+    line-height: 1.6;
+}
+
+.main .left h2 {
+    font-size: 2rem;
+    color: var(--light-color);
+}
+
+.main .left h1 {
+    font-size: 4.2rem;
+    text-transform: capitalize;
+    font-weight: 700;
+    margin: 15px 0;
+    color: var(--black);
+}
+
+.main .left p {
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+    color: var(--light-color);
+}
+
+.main .left button {
+    padding: 15px 45px;
+    font-size: 1.4rem;
+    color: #fff;
+    background-image: linear-gradient(to right, #649bff, #0070fa, #649bff);
+    border-radius: 10px;
+    cursor: pointer;
+    border: 1px solid transparent;
+    box-shadow: var(--box-shadow);
+}
+
+.main .right {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.main .right img {
+    width: 100%;
+    height: auto;
+    max-width: 500px;
+}

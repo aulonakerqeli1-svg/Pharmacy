@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login Page</title>
+  <link rel="stylesheet" href="../css/login.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Andika&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+</head>
+<body>
+
+<!-- Header -->
+<header class="header">
+  <a href="#" class="logo">
+    <img src="../img/logo.png" alt="Logo">
+  </a>
+  <nav class="headbar">
+    <a href="index.html">Home</a>
+    <a href="login.html">Login</a>
+    <a href="doc.html">Doctor</a>
+    <a href="medicine.html">Medicine</a>
+    <a href="service.html">Service</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <div class="menubtn">
+    <button>Helpline</button>
+  </div>
+</header>
+
+<!-- Container -->
+<div class="container" id="container">
+  <!-- Sign Up -->
+  <div class="form-container sign-up-container">
+    <form action="#">
+      <h1>Create Account</h1>
+      <div class="social-container">
+        <a href="#" class="social"><i class="fa fa-facebook"></i></a>
+        <a href="#" class="social"><i class="fa fa-google-plus-square"></i></a>
+        <a href="#" class="social"><i class="fa fa-linkedin"></i></a>
+      </div>
+      <span>or use your email for registration</span>
+      <div class="input-field"><i class="fa fa-user"></i><input type="text" placeholder="Username" /></div>
+      <div class="input-field"><i class="fa fa-envelope"></i><input type="email" placeholder="Email" /></div>
+      <div class="input-field"><i class="fa fa-lock"></i><input type="password" placeholder="Password" /></div>
+      <button>Sign Up</button>
+    </form>
+  </div>
+
+  <!-- Sign In -->
+  <div class="form-container sign-in-container">
+    <form action="#">
+      <h1>Login</h1>
+      <div class="social-container">
+        <a href="#" class="social"><i class="fa fa-facebook-official"></i></a>
+        <a href="#" class="social"><i class="fa fa-google-plus-square"></i></a>
+        <a href="#" class="social"><i class="fa fa-linkedin"></i></a>
+      </div>
+      <span>or use your account</span>
+      <div class="input-field"><i class="fa fa-user"></i><input type="text" placeholder="Username" /></div>
+      <div class="input-field"><i class="fa fa-lock"></i><input type="password" placeholder="Password" /></div>
+      <a href="#">Forgot your password?</a>
+      <button>Sign In</button>
+    </form>
+  </div>
+
+  <!-- Overlay -->
+  <div class="overlay-container">
+    <div class="overlay">
+      <div class="overlay-panel overlay-left">
+        <h1>Welcome Back!</h1>
+        <p>To keep connected with us please login with your personal info</p>
+        <img src="../img/3.jpeg" style="height: 25rem; width: 300px; padding-top: 5%;" />
+        <button class="btn" id="signIn">Sign In</button>
+      </div>
+      <div class="overlay-panel overlay-right">
+        <h1>Hello User!</h1>
+        <p>Enter your personal details and start your journey with us</p>
+        <img src="../img/4.png" style="height: 25rem; width: 300px; padding-top: 5%;" />
+        <button class="btn" id="signUp">Sign Up</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  const signUpButton = document.getElementById("signUp");
+  const signInButton = document.getElementById("signIn");
+  const container = document.getElementById("container");
+
+  signUpButton.addEventListener("click", () => {
+    container.classList.add("right-panel-active");
+  });
+
+  signInButton.addEventListener("click", () => {
+    container.classList.remove("right-panel-active");
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,235 @@
+@import url('https://fonts.googleapis.com/css2?family=Andika&display=swap');
+
+:root {
+  --black: black;
+  --purple: purple;
+  --dark-moderate-violet: #663399;
+  --light-color: #666;
+  --box-shadow: 2px 2px 12px grey;
+}
+
+* {
+  font-family: 'Andika', sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+  overflow-x: hidden;
+  scroll-padding-top: 7rem;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #fff;
+}
+
+/* Header */
+.header {
+  height: 100px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2rem 9%;
+  background-color: #fff;
+  z-index: 1000;
+  box-shadow: var(--box-shadow);
+  border-bottom: 1px solid #ccc;
+}
+
+.header .logo img {
+  height: 80px;
+  width: auto;
+}
+
+.headbar {
+  display: flex;
+  gap: 2rem;
+}
+
+.headbar a {
+  font-size: 1.7rem;
+  border-radius: .5rem;
+  padding: .5rem 1.5rem;
+  color: var(--light-color);
+  position: relative;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.headbar a:hover {
+  color: #fff;
+  background: linear-gradient(120deg, #FAB2FF 40%, #663399);
+}
+
+/* Helpline Button */
+.menubtn button {
+  padding: 10px 45px;
+  font-size: 1.4rem;
+  color: #fff;
+  border-radius: 10px;
+  cursor: pointer;
+  border: none;
+  background-image: linear-gradient(to right, #649bff, #0070fa, #649bff);
+  transition: 0.3s;
+}
+
+.menubtn button:hover {
+  opacity: 0.9;
+}
+
+/* Contact Section */
+.top .con {
+  padding-top: 12%;
+  text-align: center;
+  color: #5969c2;
+}
+
+.top .con .heading {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.top .con hr {
+  width: 80px;
+  height: 3px;
+  background-color: #5969c2;
+  border: none;
+  margin: 0.5rem auto 2rem auto;
+}
+
+/* Doctor Cards Grid */
+.wrapper {
+  padding: 5% 2%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  justify-items: center;
+}
+
+.container {
+  height: 333px;
+  width: 250px;
+  position: relative;
+  background: linear-gradient(120deg, #FAB2FF 40%, #663399) 0 100% no-repeat;
+  background-size: 100% 200%;
+  transition: 0.7s;
+  overflow: hidden;
+  box-shadow: var(--box-shadow);
+  border-radius: 10px;
+}
+
+.img-wrapper {
+  height: 100%;
+  width: 100%;
+  position: relative;
+}
+
+.container img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.container:hover {
+  background-position: 0 0;
+}
+
+.details {
+  position: absolute;
+  background-color: #ffffff;
+  color: #000000;
+  width: 85%;
+  text-align: center;
+  padding: 10px 0;
+  bottom: -100px;
+  left: 0;
+  right: 0;
+  margin: auto;
+  transition: 0.5s;
+  opacity: 0.95;
+  border-radius: 5px;
+}
+
+.container:hover .details {
+  bottom: 15px;
+}
+
+h3 {
+  font-size: 1.6rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+h5 {
+  font-size: 1.3rem;
+  font-weight: normal;
+}
+
+/* Social Icons */
+.social-icons {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.social-icons i {
+  font-size: 18px;
+  margin: 0 5px;
+  color: #333;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.social-icons i:hover {
+  color: #663399;
+}
+
+/* Image Overlay */
+.img-wrapper::after {
+  position: absolute;
+  content: '';
+  height: 100%;
+  width: 100%;
+  background-color: #000000;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  transition: 0.7s;
+}
+
+.container:hover .img-wrapper::after {
+  opacity: 0.3;
+}
+
+/* Location Section */
+.bottom .con {
+  text-align: center;
+  padding: 4% 2%;
+}
+
+.bottom .con .heading {
+  color: #5969c2;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.bottom .con hr {
+  width: 80px;
+  height: 3px;
+  background-color: #5969c2;
+  border: none;
+  margin: 0.5rem auto 2rem auto;
+}
+
+.bottom .con iframe {
+  width: 100%;
+  height: 500px;
+  border: none;
+  border-radius: 10px;
+}
